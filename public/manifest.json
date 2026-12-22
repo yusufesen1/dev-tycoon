@@ -1,0 +1,10 @@
+{
+  "name": "BYTE EMPIRE - Software Tycoon",
+  "short_name": "ByteEmpire",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1c2c",
+  "theme_color": "#1a1c2c",
+  "orientation": "any",
+  "icons": []
+}
